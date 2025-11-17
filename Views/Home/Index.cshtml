@@ -1,0 +1,116 @@
+﻿@{
+    ViewData["Title"] = "CampusLink - Ndejje University";
+    Layout = "_Layout";
+}
+
+<style>
+    .hero-section {
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                    url('/images/university-bg.png') center/cover no-repeat;
+        height: 80vh;
+        display: flex;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+    
+    .hero-content h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    
+    .stats-section {
+        padding: 4rem 0;
+        background: #f8f9fa;
+    }
+    
+    .stat-card {
+        text-align: center;
+        padding: 2rem;
+        border-radius: 10px;
+        background: white;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .stat-number {
+        font-size: 3rem;
+        font-weight: bold;
+        color: #007bff;
+    }
+</style>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Welcome to CampusLink</h1>
+            <p class="lead" style="font-size: 1.5rem;">Faculty of Science and IT Student Management System</p>
+            <p style="font-size: 1.2rem;">Efficiently manage student records with our modern web application</p>
+            <div class="mt-4">
+                <a href="/Account/Login" class="btn btn-primary btn-lg me-3">Teacher Login</a>
+                <a href="/Home/About" class="btn btn-outline-light btn-lg">Learn More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="stat-card">
+                    <div class="stat-number">@ViewBag.StudentCount</div>
+                    <h4>Students Registered</h4>
+                    <p>Currently enrolled in Faculty of Science and IT</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <h4>System Availability</h4>
+                    <p>Access student records anytime, anywhere</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <h4>Secure</h4>
+                    <p>Protected teacher-only access system</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section style="padding: 4rem 0;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2>About CampusLink</h2>
+                <p class="lead">A modern student management system designed specifically for Ndejje University's Faculty of Science and IT.</p>
+                <p>Our system provides teachers with an intuitive interface to manage student records, track registrations, and maintain accurate student information.</p>
+                <ul>
+                    <li>Easy student registration and management</li>
+                    <li>Secure teacher authentication system</li>
+                    <li>Real-time student data access</li>
+                    <li>User-friendly web interface</li>
+                </ul>
+            </div>
+            <div class="col-lg-6 text-center">
+                <i class="fas fa-graduation-cap" style="font-size: 8rem; color: #007bff;"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <!-- This section can be empty -->
+}
